@@ -1,0 +1,25 @@
+
+button{
+    height:30px;
+    width:20%;
+    background-color:blue;
+    margin-bottom:10px;
+    border-radius:5px;
+    margin-left:20px;
+}
+.a1{
+    margin:10px;
+
+}
+.b1{
+    
+    padding:20px
+}
+.c1{
+    text-align:center;
+    display-flex;
+    flex-row;
+    justify-content:center;
+    border-color:black;
+    border-width:1px;
+}
